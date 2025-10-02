@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio</title>
+
+  <style>
+    /* 🖼️ Fondo */
+    body {
+      background-image: url("vj1.webp");
+      background-size: cover;
+      background-attachment: fixed;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* 📌 Título */
+    h1 {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 40px;
+      color: black;
+      text-shadow: 2px 2px 5px orange;
+    }
+
+    /* 📍 Contenedor general */
+    .container {
+      max-width: 800px;
+      margin: 70px auto;
+      background: whitesmoke;
+      padding: 50px;
+      border-radius: 40px;
+      text-align: center;
+    }
+
+    /* 🔘 Botones */
+    .botones {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .botones a {
+      text-decoration: none;
+      background: orange;
+      color: black;
+      padding: 12px 25px;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .botones a:hover {
+      background: darkorange;
+      transform: scale(1.05);
+    }
+
+    /* 📋 Lista */
+    ol {
+      font-size: 20px;
+      padding-left: 20px;
+      list-style: none;
+      line-height: 1.8;
+    }
+
+    ol li::before {
+      content: "👉";
+      color: orange;
+      font-size: 22px;
+      margin-right: 8px;
+    }
+
+    ol li a {
+      text-decoration: none;
+      color: inherit;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>INICIO</h1>
+
+  <div class="container">
+    <!-- Botones -->
+    <div class="botones">
+      <a href="Juegos.html">JUEGOS</a>
+      <a href="juegos1.html">ELECCION</a>
+      <a href="juegos2.html">POR QUE MI HOBBY</a>
+      <a href="mision.html">Objetivos</a>
+      <a href="faq.html">PREGUNTAS</a>
+    </div>
+
+    <!-- Lista -->
+    <ol>
+      <li><a>BIENVENIDO A MI HOBBY👈</a></li>
+      <li>🎮LOS VIDEO JUEGOS🎮👈</li>
+    </ol>
+  </div>
+
+</body>
+</html>
